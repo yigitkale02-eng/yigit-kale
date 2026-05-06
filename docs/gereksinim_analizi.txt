@@ -1,0 +1,17 @@
+BGT 132 YAZILIM GELİŞTİRME TEKNOLOJİLERİ - GEREKSİNİM ANALİZİ
+
+1. Projenin Amacı ve Kapsamı:
+Bu yazılım, bireysel sporcuların fiziksel parametrelerine göre günlük kalori (BMR), makro besin, su ve kuvvet (1RM) gelişimlerini hesaplayan ve bunlara göre supplement kombinasyonları öneren kişisel bir analiz panelidir.
+
+2. Fonksiyonel Gereksinimler (Functional Requirements):
+- Kullanıcı yaş, boy, kilo ve cinsiyet bilgilerini girerek günlük kalori ihtiyacını hesaplayabilmelidir.
+- Sistem, hedeflere (Hacim, Definasyon, Koruma) göre makro besin dağılımını (Protein, Karbonhidrat, Yağ) dinamik hesaplamalıdır.
+- Kullanıcı, antrenman ağırlık ve tekrar verilerini girerek 1RM (Tek Tekrar Maksimumu) gelişimini takip edebilmelidir.
+- Akıllı supplement testi; kullanıcının uyku, diyet, hedef ve eklem durumuna göre kişisel supplement kombinasyonu listelemelidir.
+- Sanal ödeme simülasyonu ile paket satın alımlarında kart kontrolü yapılabilmelidir.
+- Sistem, kullanıcıların kayıt olup giriş yapabilmesine imkan tanımalı, Beni Hatırla özelliğiyle kullanıcı oturumunu tarayıcıda saklayabilmelidir.
+
+3. Fonksiyonel Olmayan Gereksinimler (Non-Functional Requirements):
+- Güvenlik: Kullanıcı verileri doğrudan manipüle edilememeli, OOP kapsülleme standartları uygulanmalıdır.
+- Hız: Tüm hesaplamalar istemci tarafında (Client-side) milisaniyeler içinde tamamlanmalıdır.
+- Kullanılabilirlik: Arayüz modern, mobil uyumlu (Responsive) ve premium karanlık temada olmalıdır.
