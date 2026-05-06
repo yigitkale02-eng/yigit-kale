@@ -1,0 +1,66 @@
+BGT 132 - TEXT TABANLI UML DİYAGRAMLARI (PlantUML Standartlarında)
+
+=========================================
+1. CLASS DIAGRAM (Sınıf Diyagramı)
+=========================================
+
+@startuml
+class Kullanici {
+    - String #name
+    - int #age
+    + getName(): String
+    + setName(value: String): void
+    + getAge(): int
+    + setAge(value: int): void
+}
+
+class Sporcu {
+    - int #height
+    - int #weight
+    - String #gender
+    + getHeight(): int
+    + setHeight(value: int): void
+    + getWeight(): int
+    + setWeight(value: int): void
+    + getGender(): String
+}
+
+class Hesaplayici {
+    + bmrHesapla(sporcu: Sporcu, hedef: String): int
+    + makroHesapla(kilo: int, kalori: int): Object
+    + suIhtiyaciHesapla(kilo: float): float
+    + birRmHesapla(agirlik: float, tekrar: int): int
+}
+
+class SupplementRehberi {
+    + createProtocol(goal: String, diet: String, sleep: String, joint: String): Array
+}
+
+class OdemeSistemi {
+    + islemYap(kartSahibi: String, kartNo: String, ay: String, yil: String, cvv: String): Object
+}
+
+Kullanici <|-- Sporcu : Inheritance (Kalıtım)
+@enduml
+
+
+=========================================
+2. USE CASE DIAGRAM (Kullanım Senaryosu)
+=========================================
+
+@startuml
+actor "Ziyaretçi / Sporcu" as User
+actor "Sistem" as System
+
+User --> (Anasayfa ve Hakkımda Bölümünü İnceleme)
+User --> (Fiziksel Verileri Girerek BMR & Makro Hesaplama)
+User --> (Kilo Bilgisiyle Günlük Su Tüketimini Sorgulama)
+User --> (Kuvvet Verileriyle Progressive Overload Analizi Yapma)
+User --> (Supplement Testini Tamamlama)
+User --> (Kayıt Olma ve Giriş Yapma)
+User --> (Koçluk Paketlerini İnceleme ve Ödeme Simülasyonu)
+
+(Supplement Testini Tamamlama) --> System : "createProtocol() Metodunu Tetikler"
+(Fiziksel Verileri Girerek BMR & Makro Hesaplama) --> System : "bmrHesapla() Metodunu Tetikler"
+(Kayıt Olma ve Giriş Yapma) --> System : "Verileri LocalStorage'da Saklar"
+@enduml
